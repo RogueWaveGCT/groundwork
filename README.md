@@ -1,7 +1,8 @@
-# Clean Foundation: set up Claude so it cannot hurt you
+# Groundwork: set up Claude so it cannot hurt you
 
-A short, plain checklist for bringing AI into a firm where your name is on the work.
-You do not control AI with clever wording. You control what it can touch.
+The groundwork you do before you build anything real on AI, for a firm where your
+name is on the work. You do not control AI with clever wording. You control what it
+can touch.
 
 ## The five basics (do these first)
 
